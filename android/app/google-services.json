@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "186719722830",
+    "firebase_url": "https://sleep-app-cf889-default-rtdb.firebaseio.com",
+    "project_id": "sleep-app-cf889",
+    "storage_bucket": "sleep-app-cf889.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186719722830:android:01dd63318ddeb623d4921f",
+        "android_client_info": {
+          "package_name": "com.tokntech.sleep"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "186719722830-it4p0n62mibp3jtrbcf9k9f0sqturgmj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCRuH0eA93OAJrsenBYH2Yi7ppk2zuQEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "186719722830-it4p0n62mibp3jtrbcf9k9f0sqturgmj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
