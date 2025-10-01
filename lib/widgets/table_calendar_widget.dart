@@ -67,8 +67,6 @@ class _TableCalendarWidgetState extends State<TableCalendarWidget> {
     var chosenDate=context.watch<TableCalendarProvider>().chosenDate;
     var calendarFormat=context.watch<TableCalendarProvider>().calendarFormat;
 
-
-
     print("chosen date:"+chosenDate.toString());
 
     return (initialDate!=null)?Column(

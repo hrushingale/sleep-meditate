@@ -402,7 +402,6 @@ class _PlayerScreenState extends State<PlayerScreen> with WidgetsBindingObserver
                                 IconButton(
 
                                     onPressed: (){
-                                      // context.read<PlayerProvider>().setFav(musicFile,taskText);
                                       context.read<MusicPlayerProvider>().addFavorites(element);
 
 

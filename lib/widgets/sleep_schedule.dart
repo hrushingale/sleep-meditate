@@ -91,10 +91,6 @@ class _SleepScheduleState extends State<SleepSchedule> {
 
                           }
 
-
-
-
-
                         },
 
                         child: timeBlock((widget.defaultSleep==0)?sleepTime:defaultSleep, "images/sleep_schedule/sleeping.svg",context)

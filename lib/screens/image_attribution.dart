@@ -54,6 +54,7 @@ class ImageAttribution extends StatelessWidget {
 
                               borderRadius: BorderRadius.circular(10),
                               child: CachedNetworkImage(
+
                                 imageUrl: img.img,
                               fit: BoxFit.cover,))),
                       title: RichText(

@@ -189,7 +189,8 @@ class _SoundScreenState extends State<SoundScreen> {
 
                       child: MusicElement(musicFile: music[index]))
               ),
-            ):Center(
+            ):
+            Center(
                 child:
                 Padding(
                   padding: const EdgeInsets.only(left: 20,right: 20,bottom: 20),
